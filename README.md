@@ -9,7 +9,7 @@ IOC-enriched records, with an audit trail and no plaintext secrets.**
 [![Release](https://img.shields.io/github/v/release/chanchalvdev/parser-app?color=10b981)](https://github.com/chanchalvdev/parser-app/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 <br/>
-![Go](https://img.shields.io/badge/Go-1.23-00ADD8?logo=go&logoColor=white)
+![Go](https://img.shields.io/badge/Go-1.26-00ADD8?logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
@@ -289,8 +289,8 @@ curl -s localhost:8088/api/v1/dashboard/summary | jq
 
 | Suite | Command | Coverage |
 |---|---|---|
-| Go API | `make test-api` | handlers, services, repositories (19 tests) + `go vet` in CI |
-| Python worker | `make test-worker` | archive safety (traversal, limits, 7z, AES zip), file detection, CSV/JSON parsers, entity extraction, infostealer grammar and redaction, FIFO queue order (37 tests) |
+| Go API | `make test-api` | handlers, services, repositories (21 tests) + `go vet` in CI |
+| Python worker | `make test-worker` | archive safety (traversal, limits, 7z, AES zip), file detection, CSV/JSON parsers, entity extraction, infostealer grammar and redaction, FIFO queue order (43 tests) |
 | Web | `make test-web` | Vitest + production build |
 | End-to-end | `make e2e-upload` | live upload → worker → Postgres → OpenSearch assertions |
 
@@ -346,6 +346,11 @@ Design notes: [system usage guide](docs/plans/system-usage-guide.md) ·
 - [ ] Export endpoints (CSV/JSON) for search results and credential sets
 - [ ] Multi-tenant auth end to end (tenant scoping exists in schema and settings)
 - [ ] Linting gates (golangci-lint, ruff, eslint) in CI
+
+## Contributing
+
+Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md), and report
+vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
 
 ## Author
 

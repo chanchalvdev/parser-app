@@ -6,6 +6,15 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Security
+- Go 1.26.11 and patched `chi`, `go-redis`, `pgx`, `x/net` and `x/text`: `govulncheck` now
+  reports 0 vulnerabilities reachable from the API (previously 43, mostly in the Go 1.23 standard library).
+- Worker: `py7zr` 1.1.3 and `pyzipper` 0.4.0, the libraries that open untrusted archives
+  (8 known advisories fixed).
+- Web: lockfile refresh and Vitest 5 remove the critical and high advisories in build and test tooling.
+- Docker images: Go 1.26 for the API, Node 22 for the web app.
+- `CONTRIBUTING.md`, `SECURITY.md` and issue templates.
+
 ### Added
 - Free-tier hosted deployment: Render blueprint with Neon, Cloudflare R2 and Aiven; optional VM
   deployment with Caddy; 10 MB hosted upload cap.
