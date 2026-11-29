@@ -1,0 +1,30 @@
+name: Bug report
+description: Something did not extract, parse or search as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please do **not** attach real credential dumps or breach data. Describe the file instead, or build a sample with `infra/scripts/create_sample_archives.py`."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you uploaded (format, size, nesting depth, encrypted or not), what you expected, and what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Job events or logs
+      description: Relevant job events, worker logs or API errors. Remove any secrets first.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
